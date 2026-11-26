@@ -15,18 +15,19 @@ type Product = {
   price: number
   stock: number
   color: string
+  image: string
 }
 type CartItem = { id: string; qty: number }
 
 const PRODUCTS: Product[] = [
-  { id: 'yirg', nameEn: 'Yirgacheffe washed', nameAr: 'يرغاشيف مغسولة', originEn: 'Ethiopia', originAr: 'إثيوبيا', roast: 'light', notesEn: 'Jasmine, apricot, bergamot', notesAr: 'ياسمين، مشمش، برغموت', altitude: '2,100 m', price: 16.49, stock: 14, color: '#c98f4e' },
-  { id: 'huila', nameEn: 'Huila pink bourbon', nameAr: 'هوايلا بوربون وردي', originEn: 'Colombia', originAr: 'كولومبيا', roast: 'medium', notesEn: 'Red apple, panela, cocoa', notesAr: 'تفاح أحمر، بانيلا، كاكاو', altitude: '1,750 m', price: 15.73, stock: 22, color: '#8a4b2a' },
-  { id: 'cerrado', nameEn: 'Cerrado natural', nameAr: 'سيرادو طبيعية', originEn: 'Brazil', originAr: 'البرازيل', roast: 'medium', notesEn: 'Hazelnut, milk chocolate, orange', notesAr: 'بندق، شوكولاتة بالحليب، برتقال', altitude: '1,100 m', price: 13.87, stock: 31, color: '#a06a35' },
-  { id: 'kenya', nameEn: 'Nyeri AA', nameAr: 'نييري AA', originEn: 'Kenya', originAr: 'كينيا', roast: 'light', notesEn: 'Blackcurrant, grapefruit, brown sugar', notesAr: 'كشمش أسود، جريب فروت، سكر بني', altitude: '1,900 m', price: 18.29, stock: 9, color: '#7a2e1d' },
-  { id: 'antigua', nameEn: 'Antigua valley', nameAr: 'وادي أنتيغوا', originEn: 'Guatemala', originAr: 'غواتيمالا', roast: 'dark', notesEn: 'Dark chocolate, smoke, spice', notesAr: 'شوكولاتة داكنة، دخان، توابل', altitude: '1,600 m', price: 14.95, stock: 17, color: '#4a2c17' },
-  { id: 'sumatra', nameEn: 'Mandheling', nameAr: 'ماندهيلينغ', originEn: 'Indonesia', originAr: 'إندونيسيا', roast: 'dark', notesEn: 'Cedar, dark cocoa, earthy', notesAr: 'أرز، كاكاو داكن، ترابي', altitude: '1,400 m', price: 15.19, stock: 12, color: '#5c3a21' },
-  { id: 'tarrazu', nameEn: 'Tarrazu honey', nameAr: 'تارازو عسلية', originEn: 'Costa Rica', originAr: 'كوستاريكا', roast: 'medium', notesEn: 'Honey, stone fruit, caramel', notesAr: 'عسل، فواكه حجرية، كراميل', altitude: '1,800 m', price: 17.41, stock: 19, color: '#b5773a' },
-  { id: 'decaf', nameEn: 'Decaf house blend', nameAr: 'مزيج البيت منزوع الكافيين', originEn: 'Brazil', originAr: 'البرازيل', roast: 'medium', notesEn: 'Cocoa, walnut, molasses', notesAr: 'كاكاو، جوز، دبس', altitude: '1,050 m', price: 13.57, stock: 26, color: '#6b4a2f' },
+  { id: 'yirg', nameEn: 'Yirgacheffe washed', nameAr: 'يرغاشيف مغسولة', originEn: 'Ethiopia', originAr: 'إثيوبيا', roast: 'light', notesEn: 'Jasmine, apricot, bergamot', notesAr: 'ياسمين، مشمش، برغموت', altitude: '2,100 m', price: 16.49, stock: 14, image: 'https://images.pexels.com/photos/16682442/pexels-photo-16682442/free-photo-of-coffee-beans-on-a-counter-top.jpeg?cs=tinysrgb&dpr=1&w=500', color: '#c98f4e' },
+  { id: 'huila', nameEn: 'Huila pink bourbon', nameAr: 'هوايلا بوربون وردي', originEn: 'Colombia', originAr: 'كولومبيا', roast: 'medium', notesEn: 'Red apple, panela, cocoa', notesAr: 'تفاح أحمر، بانيلا، كاكاو', altitude: '1,750 m', price: 15.73, stock: 22, image: 'https://images.pexels.com/photos/4927237/pexels-photo-4927237.jpeg?cs=tinysrgb&dpr=1&w=500', color: '#8a4b2a' },
+  { id: 'cerrado', nameEn: 'Cerrado natural', nameAr: 'سيرادو طبيعية', originEn: 'Brazil', originAr: 'البرازيل', roast: 'medium', notesEn: 'Hazelnut, milk chocolate, orange', notesAr: 'بندق، شوكولاتة بالحليب، برتقال', altitude: '1,100 m', price: 13.87, stock: 31, image: 'https://images.pexels.com/photos/29317659/pexels-photo-29317659/free-photo-of-hand-holding-opened-bag-of-coffee-beans.jpeg?cs=tinysrgb&dpr=1&w=500', color: '#a06a35' },
+  { id: 'kenya', nameEn: 'Nyeri AA', nameAr: 'نييري AA', originEn: 'Kenya', originAr: 'كينيا', roast: 'light', notesEn: 'Blackcurrant, grapefruit, brown sugar', notesAr: 'كشمش أسود، جريب فروت، سكر بني', altitude: '1,900 m', price: 18.29, stock: 9, image: 'https://images.pexels.com/photos/33015766/pexels-photo-33015766/free-photo-of-close-up-of-roasted-coffee-beans-on-white-background.jpeg?cs=tinysrgb&dpr=1&w=500', color: '#7a2e1d' },
+  { id: 'antigua', nameEn: 'Antigua valley', nameAr: 'وادي أنتيغوا', originEn: 'Guatemala', originAr: 'غواتيمالا', roast: 'dark', notesEn: 'Dark chocolate, smoke, spice', notesAr: 'شوكولاتة داكنة، دخان، توابل', altitude: '1,600 m', price: 14.95, stock: 17, image: 'https://images.pexels.com/photos/16541078/pexels-photo-16541078/free-photo-of-pouring-milk-to-coffee.jpeg?cs=tinysrgb&dpr=1&w=500', color: '#4a2c17' },
+  { id: 'sumatra', nameEn: 'Mandheling', nameAr: 'ماندهيلينغ', originEn: 'Indonesia', originAr: 'إندونيسيا', roast: 'dark', notesEn: 'Cedar, dark cocoa, earthy', notesAr: 'أرز، كاكاو داكن، ترابي', altitude: '1,400 m', price: 15.19, stock: 12, image: 'https://images.pexels.com/photos/19162213/pexels-photo-19162213/free-photo-of-dark-coffee-beans.jpeg?cs=tinysrgb&dpr=1&w=500', color: '#5c3a21' },
+  { id: 'tarrazu', nameEn: 'Tarrazu honey', nameAr: 'تارازو عسلية', originEn: 'Costa Rica', originAr: 'كوستاريكا', roast: 'medium', notesEn: 'Honey, stone fruit, caramel', notesAr: 'عسل، فواكه حجرية، كراميل', altitude: '1,800 m', price: 17.41, stock: 19, image: 'https://images.pexels.com/photos/144253/coffee-coffee-cup-porcelain-coffee-beans-144253.jpeg?cs=tinysrgb&dpr=1&w=500', color: '#b5773a' },
+  { id: 'decaf', nameEn: 'Decaf house blend', nameAr: 'مزيج البيت منزوع الكافيين', originEn: 'Brazil', originAr: 'البرازيل', roast: 'medium', notesEn: 'Cocoa, walnut, molasses', notesAr: 'كاكاو، جوز، دبس', altitude: '1,050 m', price: 13.57, stock: 26, image: 'https://images.pexels.com/photos/5619514/pexels-photo-5619514.jpeg?cs=tinysrgb&dpr=1&w=500', color: '#6b4a2f' },
 ]
 
 const PLANS = [
@@ -155,7 +156,7 @@ export default function App() {
           <div className="mt-8 grid grid-cols-2 gap-4 md:grid-cols-4">
             {[...new Map(PRODUCTS.map(p => [lang === 'ar' ? p.originAr : p.originEn, p])).entries()].map(([org, p]) => (
               <button key={org} onClick={() => { setOrigin(org); document.getElementById('shop')?.scrollIntoView({ behavior: 'smooth' }) }} className="motion-hover rounded-2xl border border-[#e8ddd2] bg-white p-4 text-start hover:shadow-md active:scale-[0.98]">
-                <span className="block h-12 w-12 rounded-full" style={{ backgroundColor: p.color }} aria-hidden="true" />
+                <img src={p.image} alt="" loading="lazy" className="block h-12 w-12 rounded-full object-cover" />
                 <span className="title-3 mt-4 block">{org}</span>
                 <span className="caption-2 block text-[#6b6b6b]">{p.altitude}</span>
               </button>
@@ -193,9 +194,7 @@ export default function App() {
             <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
               {filtered.map(p => (
                 <article key={p.id} className="motion-hover flex flex-col rounded-2xl border border-[#e8ddd2] bg-white p-4 hover:shadow-md">
-                  <div className="flex h-32 items-center justify-center rounded-lg" style={{ backgroundColor: p.color + '22' }} aria-hidden="true">
-                    <Coffee size={56} weight="fill" style={{ color: p.color }} />
-                  </div>
+                  <img src={p.image} alt={lang === 'ar' ? p.nameAr : p.nameEn} loading="lazy" className="h-32 w-full rounded-lg object-cover" />
                   <h3 className="title-2 mt-4">{lang === 'ar' ? p.nameAr : p.nameEn}</h3>
                   <p className="caption-2 mt-2 text-[#6b6b6b]">{lang === 'ar' ? p.originAr : p.originEn} · {t(`shop.${p.roast}`)} · {p.altitude}</p>
                   <p className="body-6 mt-2">{t('shop.notes')}: {lang === 'ar' ? p.notesAr : p.notesEn}</p>
@@ -269,7 +268,7 @@ export default function App() {
                 <ul className="mt-8 space-y-4">
                   {cart.map(item => { const p = PRODUCTS.find(x => x.id === item.id)!; return (
                     <li key={item.id} className="flex items-center gap-4 rounded-2xl border border-[#e8ddd2] p-4">
-                      <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg" style={{ backgroundColor: p.color + '22' }}><Coffee size={24} style={{ color: p.color }} /></span>
+                      <img src={p.image} alt={lang === 'ar' ? p.nameAr : p.nameEn} loading="lazy" className="h-12 w-12 shrink-0 rounded-lg object-cover" />
                       <div className="min-w-0 flex-1"><p className="title-4 truncate">{lang === 'ar' ? p.nameAr : p.nameEn}</p><p className="caption-5 text-[#6b6b6b]">${p.price.toFixed(2)}</p></div>
                       <div className="flex items-center gap-2">
                         <button onClick={() => setQty(item.id, item.qty - 1)} aria-label="Decrease"><Minus size={16} /></button>
@@ -313,7 +312,7 @@ export default function App() {
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/40 p-4" role="dialog" aria-modal="true">
           <div className="w-full max-w-md rounded-2xl bg-white p-4">
             <div className="flex items-center justify-between"><h2 className="heading-6">{lang === 'ar' ? detail.nameAr : detail.nameEn}</h2><button onClick={() => setDetail(null)} aria-label={t('cart.close')}><X size={20} /></button></div>
-            <div className="mt-4 flex h-32 items-center justify-center rounded-lg" style={{ backgroundColor: detail.color + '22' }}><Coffee size={56} style={{ color: detail.color }} /></div>
+            <img src={detail.image} alt={lang === 'ar' ? detail.nameAr : detail.nameEn} loading="lazy" className="mt-4 h-32 w-full rounded-lg object-cover" />
             <dl className="mt-4 space-y-2 body-6">
               <div className="flex justify-between"><dt>{t('shop.origin')}</dt><dd>{lang === 'ar' ? detail.originAr : detail.originEn}</dd></div>
               <div className="flex justify-between"><dt>{t('shop.roast')}</dt><dd>{t(`shop.${detail.roast}`)}</dd></div>
